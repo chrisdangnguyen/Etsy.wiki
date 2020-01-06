@@ -44,7 +44,7 @@
 | ------------- |:-------------:| -----: |
 | `id` | integer | not null, indexed, primary key |
 | `product_name`      | string | not null, indexed  |
-|`description`| string| not null|
+|`detail`| string| not null|
 | `price` | integer | not null |
 | `store_id` | integer | not null, foreign key |
 | `created_at` | datetime | not null |
