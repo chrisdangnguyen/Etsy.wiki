@@ -1,1 +1,1 @@
-Welcome to the schema-table wiki!
+Welcome to the Etziees wiki! Keep on, keepin' on!
