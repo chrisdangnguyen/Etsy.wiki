@@ -8,23 +8,35 @@
 | password_digest    | string    |   not null |
 | session_token | string      |    not null, indexed, unique  |
 | created_at     | datetime     |   not null  |
-| email | datetime     |    not null |
+| updated_at | datetime     |    not null |
 
-# comments
+# shops
+
+| column name   | data type     | details|
+| ------------- |:-------------:| -----: |
+| id      | integer | not null, primary key |
+| user_id      | integer      |   not null, indexed, foreign key |
+| shop_name  | integer | not null, indexed |
+| description | string   |    not null |
+| product_id | integer | not null, indexed, foreign key|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+
+# comments/reviews
 
 | column name   | data type     | details|
 | ------------- |:-------------:| -----: |
 | id      | integer | not null, primary key |
 | body      | string      |   not null |
-| review  | integer | not null |
-| author_id | integer      |    not null, indexed, foreign key  |
+| rating  | integer | not null |
+| user_id | integer      |    not null, indexed, foreign key  |
 | product_id | integer | not null, indexed, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-author_id references users
-product_id references products
----
+* author_id references users
+* product_id references products
 
 # products
 
@@ -32,7 +44,25 @@ product_id references products
 | ------------- |:-------------:| -----: |
 | id | integer | not null, indexed, primary key |
 | name      | string | not null, indexed  |
+|description| string| not null|
 | price | integer | not null |
+| shop_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* shop_id references shops
+
+# shopping cart items
+
+| column name   | data type     | details|
+| ------------- |:-------------:| -----: |
+| id | integer | not null, indexed, primary key |
+| user_id      | integer | not null, indexed, foreign key  |
+|product_id| integer| not null, foreign key|
+| quantity | integer | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* user_id references users
+* product_id references products
 
