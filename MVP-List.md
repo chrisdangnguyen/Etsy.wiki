@@ -13,13 +13,13 @@ Etzieees is an e-commerce website focused on custom/handmade and vintage supplie
 * Logged in Users can edit their listed products
 * Users can see all products
 
-### 4. Shopping Cart (01/10/2019, 2 days) 
-* Users can add and remove items from the cart 
-* There is a show page for ll items in the cart
-
-### 5. Comment/Reviews (01/12/2019, 2 days) 
+### 4. Comment/Reviews (01/10/2019, 2 days) 
 * Logged in Users can create reviews with a rating for products
 * Ratings are displayed on product show page 
+
+### 5. Shopping Cart (01/12/2019, 2 days) 
+* Users can add and remove items from the cart 
+* There is a show page for ll items in the cart
 
 ### 6. Search (01/14/2019, 2 days) 
 * Ability to search via product name, store name, and owner
