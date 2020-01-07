@@ -25,4 +25,15 @@
 * `PATCH /api/reviews/:id` - edit a review; need to be logged in
 * `DELETE /api/reviews/:id` - remove a review; need to be logged in
 
-## 
+## products 
+* `GET /api/products` - returns relevant products (filtered by data/params)
+* `GET /api/products/:id` - returns product
+* `POST /api/users/:user_id/products` - create a product; need to be logged in
+* `PATCH /api/users/:user_id/products/:id` - edit a product; need to be logged in
+* `DELETE /api/users/:user_id/products/:id` - remove a product; need to be logged in
+
+## shopping cart items
+* `GET /api/shopping_cart_items` - return all items in shopping cart
+* `POST /api/shopping_cart_items` - create a shopping cart item (adding to a cart)
+* `PATCH /api/shopping_cart_items/:id` - edit a shopping cart item
+* `DELETE /api/shopping_cart_items/:id` - remove a shopping cart item
