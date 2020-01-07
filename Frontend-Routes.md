@@ -17,21 +17,21 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/shopping_cart`
   * `ShoppingCartComponent`
 * `/users/:userId`
-* `UserProfileComponent`
+  * `UserProfileComponent`
 * `/users/:userId`
-* `UserEditForm`
+  * `UserEditForm`
 * `/shops/new`
-* `ShopForm`
+  * `ShopForm`
 * `/shops/:shopId`
-* `ShopProfileComponent`
+  * `ShopProfileComponent`
 * `/shops/:shopId/edit`
-* `ShopForm`
+  * `ShopForm`
 * `/items/new`
-* `ItemForm`
+  * `ItemForm`
 * `/items/edit`
-* `ItemForm`
+  * `ItemForm`
 * `/items`
-* `ItemIndexComponent`
+  * `ItemIndexComponent`
 * `/items/:itemId`
- * `ItemShow`
+  * `ItemShow`
 
