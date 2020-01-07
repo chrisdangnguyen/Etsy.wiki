@@ -52,7 +52,7 @@
         productId: 1,
       }
     },
-   Products: {
+   products: {
       10: {
         id: 25,
         productName: "emerald ring",
