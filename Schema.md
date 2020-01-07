@@ -5,7 +5,6 @@
 | `id`            | integer  | not null, primary key |
 | `username`     |string     |   not null, indexed, unique  |
 | `email` | string     |    not null, indexed, unique  |
-|`image_url`| string| not null|
 | `password_digest`    | string    |   not null |
 | `session_token` | string      |    not null, indexed, unique  |
 | `created_at`     | datetime     |   not null  |
@@ -19,7 +18,6 @@
 | `user_id`      | integer      |   not null, indexed, foreign key |
 | `shop_name`  | string | not null, indexed |
 | `description` | string   |    not null |
-|`image_url`| string| not null|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -48,7 +46,6 @@
 | `product_name`      | string | not null, indexed  |
 |`detail`| string| not null|
 | `price` | integer | not null |
-|`image_url`| string| not null|
 |`rating`| integer| not null|
 | `shop_id` | integer | not null, foreign key |
 | `created_at` | datetime | not null |
