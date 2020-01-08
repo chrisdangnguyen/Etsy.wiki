@@ -8,20 +8,20 @@ Etzieees is an e-commerce website focused on custom/handmade and vintage supplie
 * Users can access a demo login to navigate through the site
 * Certain features can only be used when a User is logged in (Create Shop, List Product, Purchase Product, Leave Review)
 
-### 3. Product Listings (01/08/2019, 2 days) 
+### 3. Product Listings (01/10/2019, 2 days) 
 * Logged in Users can list products through a store
 * Logged in Users can edit their listed products
 * Users can see all products
 
-### 4. Comment/Reviews (01/10/2019, 2 days) 
+### 4. Comment/Reviews (01/13/2019, 2 days) 
 * Logged in Users can create reviews with a rating for products
 * Ratings are displayed on product show page 
 
-### 5. Shopping Cart (01/12/2019, 2 days) 
+### 5. Shopping Cart (01/15/2019, 2 days) 
 * Users can add and remove items from the cart 
 * There is a show page for ll items in the cart
 
-### 6. Search (01/14/2019, 2 days) 
+### 6. Search (01/16/2019, 2 days) 
 * Ability to search via product name, store name, and owner
 
 ### 7. Production README (01/16/2019, 2 days) 
